@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ch.go2deovr'
+    compileSdk 34
+    defaultConfig {
+        applicationId "ch.go2deovr"
+        minSdk 21
+        //noinspection ExpiredTargetSdkVersion  (Oculus Go = Android 7.1.1 / API 25)
+        targetSdk 25
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.debug } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
